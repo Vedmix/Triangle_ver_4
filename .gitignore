@@ -2,3 +2,5 @@ build-*/
 *.gitignore~
 *~
 *.vscode
+*.ui
+*.user
