@@ -1,4 +1,4 @@
-#include "geometryresult.h"
+#include "ui/headers/geometryresult.hpp"
 #include <QVBoxLayout>
 #include <QHBoxLayout>
 #include <QFormLayout>

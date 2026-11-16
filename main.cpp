@@ -1,5 +1,5 @@
 #include <QApplication>
-#include "mainwindow.h"
+#include "ui/headers/mainwindow.hpp"
 
 int main(int argc, char *argv[])
 {

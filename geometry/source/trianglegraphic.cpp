@@ -1,4 +1,4 @@
-#include "trianglegraphic.h"
+#include "geometry/headers/trianglegraphic.hpp"
 #include <cmath>
 
 TriangleGraphic::TriangleGraphic(QWidget *parent)

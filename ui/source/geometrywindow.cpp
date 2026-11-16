@@ -1,5 +1,5 @@
-#include "geometrywindow.h"
-#include "geometryresult.h"
+#include "ui/headers/geometrywindow.hpp"
+#include "ui/headers/geometryresult.hpp"
 #include <QLabel>
 #include <QVBoxLayout>
 #include <QScreen>

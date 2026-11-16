@@ -1,6 +1,6 @@
-#include "mainwindow.h"
-#include "mathwindow.h"
-#include "geometrywindow.h"
+#include "ui/headers/mainwindow.hpp"
+#include "ui/headers/mathwindow.hpp"
+#include "ui/headers/geometrywindow.hpp"
 #include <QHBoxLayout>
 #include <QVBoxLayout>
 #include <QApplication>

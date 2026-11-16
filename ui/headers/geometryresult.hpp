@@ -8,10 +8,10 @@
 #include <QLineEdit>
 #include <QPushButton>
 #include <QFormLayout>
-#include "geometry/Triangle/trianglegraphic.h"
-#include "geometry/Triangle/triangle.h"
-#include "geometry/Tetragon/tetragongraphic.h"
-#include "geometry/Tetragon/tetragon.h"
+#include "geometry/headers/trianglegraphic.hpp"
+#include "geometry/headers/triangle.hpp"
+#include "geometry/headers/tetragongraphic.hpp"
+#include "geometry/headers/tetragon.hpp"
 
 class GeometryResult : public QWidget
 {

@@ -1,4 +1,4 @@
-#include "tetragongraphic.h"
+#include "geometry/headers/tetragongraphic.hpp"
 #include <cmath>
 
 TetragonGraphic::TetragonGraphic(QWidget *parent)

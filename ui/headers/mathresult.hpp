@@ -12,7 +12,7 @@
 #include <QPushButton>
 #include <QScreen>
 #include <QSpinBox>
-#include "math/matrix.h"
+#include "math/matrix.hpp"
 
 class MathResult : public QWidget
 {

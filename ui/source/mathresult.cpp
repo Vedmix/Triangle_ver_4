@@ -1,4 +1,4 @@
-#include "mathresult.h"
+#include "ui/headers/mathresult.hpp"
 #include <QVBoxLayout>
 #include <QHBoxLayout>
 #include <QFormLayout>

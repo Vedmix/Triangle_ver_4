@@ -1,6 +1,11 @@
-build-*/
+build/
 *.gitignore~
 *~
 *.vscode
 *.ui
 *.user
+.qtcreator/
+.qmake.stash
+Makefile
+bin/
+

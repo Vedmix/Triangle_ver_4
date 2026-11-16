@@ -1,5 +1,5 @@
-#include "mathwindow.h"
-#include "secmathwindow.h"
+#include "ui/headers/mathwindow.hpp"
+#include "ui/headers/secmathwindow.hpp"
 #include <QLabel>
 #include <QVBoxLayout>
 #include <QScreen>

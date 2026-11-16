@@ -1,48 +1,53 @@
-QT       += core gui
-QT       += widgets
-QT       += widgets opengl
-QT       += core gui widgets opengl openglwidgets
-greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
+QT += core gui widgets
 
+TARGET = bin/Triange
+TEMPLATE = app
 CONFIG += c++17
 
 SOURCES += \
-    geometry/Tetragon/tetragon.cpp \
-    geometry/Tetragon/tetragongraphic.cpp \
-    geometry/Triangle/triangle.cpp \
-    geometry/Triangle/trianglegraphic.cpp \
+    geometry/source/tetragon.cpp \
+    geometry/source/tetragongraphic.cpp \
+    geometry/source/triangle.cpp \
+    geometry/source/trianglegraphic.cpp \
+    ui/source/geometryresult.cpp \
+    ui/source/geometrywindow.cpp \
+    ui/source/mainwindow.cpp \
+    ui/source/mathwindow.cpp \
+    ui/source/mathresult.cpp \
+    ui/source/secmathwindow.cpp \
     math/matrix.cpp \
     math/fraction.cpp \
     math/generalMathFunctions.cpp \
-    geometryresult.cpp \
-    geometrywindow.cpp \
-    main.cpp \
-    mainwindow.cpp \
     math/vectors.cpp \
-    mathresult.cpp \
-    mathwindow.cpp \
-    secmathwindow.cpp \
-
+    main.cpp \
+    
 HEADERS += \
-    geometry/Tetragon/tetragon.h \
-    geometry/Tetragon/tetragongraphic.h \
-    geometry/Triangle/triangle.h \
-    geometry/Triangle/trianglegraphic.h \
-    math/matrix.h \
-    math/fraction.h \
-    math/generalMathFunctions.h \
-    geometryresult.h \
-    geometrywindow.h \
-    mainwindow.h \
-    math/vectors.h \
-    mathresult.h \
-    mathwindow.h \
-    secmathwindow.h \
+    geometry/headers/tetragon.hpp \
+    geometry/headers/tetragongraphic.hpp \
+    geometry/headers/triangle.hpp \
+    geometry/headers/trianglegraphic.hpp \
+    ui/headers/geometryresult.hpp \
+    ui/headers/geometrywindow.hpp \
+    ui/headers/mainwindow.hpp \
+    ui/headers/mathresult.hpp \
+    ui/headers/mathwindow.hpp \
+    ui/headers/secmathwindow.hpp \
+    math/matrix.hpp \
+    math/fraction.hpp \
+    math/generalMathFunctions.hpp \
+    math/vectors.hpp \
 
-FORMS += \
-    mainwindow.ui
+INCLUDEPATH += headers
 
-# Default rules for deployment.
-qnx: target.path = /tmp/$${TARGET}/bin
-else: unix:!android: target.path = /opt/$${TARGET}/bin
-!isEmpty(target.path): INSTALLS += target
+# Для Linux
+linux {
+    QMAKE_CXXFLAGS += -Wall -Wextra -std=c++17
+}
+
+
+# Папка для сборки (объектные файлы и исполняемый файл)
+DESTDIR = $$PWD
+OBJECTS_DIR = $$PWD/build/obj
+MOC_DIR = $$PWD/build/moc
+RCC_DIR = $$PWD/build/rcc
+UI_DIR = $$PWD/build/ui
