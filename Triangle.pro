@@ -15,10 +15,10 @@ SOURCES += \
     ui/source/mathwindow.cpp \
     ui/source/mathresult.cpp \
     ui/source/secmathwindow.cpp \
-    math/matrix.cpp \
-    math/fraction.cpp \
-    math/generalMathFunctions.cpp \
-    math/vectors.cpp \
+    math/source/matrix.cpp \
+    math/source/fraction.cpp \
+    math/source/generalMathFunctions.cpp \
+    math/source/vectors.cpp \
     main.cpp \
     
 HEADERS += \
@@ -32,20 +32,17 @@ HEADERS += \
     ui/headers/mathresult.hpp \
     ui/headers/mathwindow.hpp \
     ui/headers/secmathwindow.hpp \
-    math/matrix.hpp \
-    math/fraction.hpp \
-    math/generalMathFunctions.hpp \
-    math/vectors.hpp \
+    math/headers/matrix.hpp \
+    math/headers/fraction.hpp \
+    math/headers/generalMathFunctions.hpp \
+    math/headers/vectors.hpp \
 
 INCLUDEPATH += headers
 
-# Для Linux
 linux {
     QMAKE_CXXFLAGS += -Wall -Wextra -std=c++17
 }
 
-
-# Папка для сборки (объектные файлы и исполняемый файл)
 DESTDIR = $$PWD
 OBJECTS_DIR = $$PWD/build/obj
 MOC_DIR = $$PWD/build/moc
