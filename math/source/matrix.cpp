@@ -1,11 +1,11 @@
 #include <iostream>
 #include <fstream>
 #include <sstream>
-#include "matrix.hpp"
-#include "fraction.hpp"
+#include "math/headers/matrix.hpp"
+#include "math/headers/fraction.hpp"
 #include <cmath>
 #include <cstring>
-#include "generalMathFunctions.hpp"
+#include "math/headers/generalMathFunctions.hpp"
 using namespace std;
 
 Fraction& Matrix::operator()(int row, int col)

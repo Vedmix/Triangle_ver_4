@@ -1,8 +1,8 @@
-#include "generalMathFunctions.hpp"
+#include "math/headers/generalMathFunctions.hpp"
 #include <cmath>
 #include <iostream>
-#include "matrix.hpp"
-#include "fraction.hpp"
+#include "math/headers/matrix.hpp"
+#include "math/headers/fraction.hpp"
 using namespace std;
 
 int foundGCD(int a, int b){

@@ -8,4 +8,5 @@ build/
 .qmake.stash
 Makefile
 bin/
+.qtc_clangd/
 

@@ -1,6 +1,6 @@
 #include <iostream>
-#include "fraction.hpp"
-#include "generalMathFunctions.hpp"
+#include "math/headers/fraction.hpp"
+#include "math/headers/generalMathFunctions.hpp"
 #include <cstring>
 using namespace std;
 

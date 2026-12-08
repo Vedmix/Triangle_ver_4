@@ -1,11 +1,11 @@
 #include <iostream>
 #include <fstream>
 #include <sstream>
-#include "vectors.hpp"
-#include "fraction.hpp"
+#include "math/headers/vectors.hpp"
+#include "math/headers/fraction.hpp"
 #include <cmath>
 #include <cstring>
-#include "generalMathFunctions.hpp"
+#include "math/headers/generalMathFunctions.hpp"
 using namespace std;
 
 Vectors::Vectors(int ln, Fraction* vcInp){
